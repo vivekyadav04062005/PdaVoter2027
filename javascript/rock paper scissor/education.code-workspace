@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../education"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "rock paper scissor"
+	}
+}
+
+
+let a=20

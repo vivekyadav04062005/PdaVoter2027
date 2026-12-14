@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #17233c;
+}
+
+.navbar {
+    background: #102b50;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 12px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.hero {
+    background: linear-gradient(130deg, #102b50, #176b87);
+    color: white;
+    padding: 100px 15px;
+}
+
+.hero-tag {
+    background: rgba(255,255,255,0.15);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.hero h3 {
+    color: #ffc107;
+    margin-top: 20px;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.section-heading {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.service-card h4 {
+    font-weight: bold;
+}
+
+.service-card p {
+    color: #667085;
+    min-height: 50px;
+}
+
+.search-section {
+    background: #eaf1f8;
+}
+
+.search-box {
+    max-width: 650px;
+    background: white;
+    padding: 35px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-control,
+.form-select {
+    padding: 12px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.info-card h4 {
+    color: #176b87;
+    font-weight: bold;
+}
+
+.info-card a {
+    color: #176b87;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.help-section {
+    background: #102b50;
+    color: white;
+}
+
+.help-section h2 {
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+.footer {
+    background: #081b32;
+    color: white;
+    padding: 35px 15px;
+}
+
+.footer a {
+    color: #ffc107;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        padding: 22px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+}
